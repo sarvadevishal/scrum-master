@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Scrum Master — Executive Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/tokens.css" />
+  <link rel="stylesheet" href="/static/css/base.css" />
+  <link rel="stylesheet" href="/static/css/components.css" />
+  <link rel="stylesheet" href="/static/css/glass.css" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+  <div id="bg-orb-1" class="orb"></div>
+  <div id="bg-orb-2" class="orb"></div>
+
+  <header class="topbar glass">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">Scrum Master</span>
+      <span class="brand-sub">Executive Intelligence</span>
+    </div>
+    <nav class="tabs" id="tabs">
+      <a href="#/ingest" data-tab="ingest" class="tab">Ingest</a>
+      <a href="#/dashboard" data-tab="dashboard" class="tab">Dashboard</a>
+      <a href="#/reports" data-tab="reports" class="tab">Reports</a>
+      <a href="#/goals" data-tab="goals" class="tab">Goals 2026</a>
+      <a href="#/history" data-tab="history" class="tab">History</a>
+      <a href="#/settings" data-tab="settings" class="tab">Settings</a>
+    </nav>
+    <div class="top-actions">
+      <button class="btn ghost" id="btn-palette" title="Command palette (Ctrl+K)">⌘K</button>
+      <span class="mode-chip" id="mode-chip">…</span>
+    </div>
+  </header>
+
+  <main id="view" class="view">
+    <div class="loading">Loading…</div>
+  </main>
+
+  <div id="palette" class="palette hidden" role="dialog" aria-label="Command palette">
+    <div class="palette-card glass">
+      <input id="palette-input" type="text" placeholder="Type a command or search…" autocomplete="off" />
+      <ul id="palette-results" class="palette-results"></ul>
+      <div class="palette-hint">↑↓ navigate · ↵ select · esc close</div>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts"></div>
+
+  <div id="shortcuts-help" class="help hidden">
+    <div class="help-card glass">
+      <h3>Keyboard Shortcuts</h3>
+      <ul>
+        <li><kbd>g</kbd> <kbd>i</kbd> — Ingest</li>
+        <li><kbd>g</kbd> <kbd>d</kbd> — Dashboard</li>
+        <li><kbd>g</kbd> <kbd>r</kbd> — Reports</li>
+        <li><kbd>g</kbd> <kbd>g</kbd> — Goals</li>
+        <li><kbd>g</kbd> <kbd>h</kbd> — History</li>
+        <li><kbd>g</kbd> <kbd>s</kbd> — Settings</li>
+        <li><kbd>Ctrl</kbd>+<kbd>K</kbd> — Command palette</li>
+        <li><kbd>n</kbd> — New ingest · <kbd>/</kbd> — Search</li>
+        <li><kbd>f</kbd> — Focus mode · <kbd>?</kbd> — This help · <kbd>Esc</kbd> — Close</li>
+      </ul>
+    </div>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

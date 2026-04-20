@@ -1,0 +1,59 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+h1 { font-size: var(--fs-3xl); letter-spacing: -0.02em; }
+h2 { font-size: var(--fs-2xl); letter-spacing: -0.015em; }
+h3 { font-size: var(--fs-xl); }
+p { margin: 0; }
+
+a { color: var(--accent-2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+code, pre {
+  font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 0.92em;
+}
+
+::selection { background: rgba(108, 99, 255, 0.35); color: var(--text); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.22); }
+
+input, textarea, button { font: inherit; color: inherit; }
+textarea { resize: vertical; }
+button { cursor: pointer; border: none; background: none; }
+
+/* Decorative background orbs */
+.orb {
+  position: fixed;
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.35;
+  z-index: 0;
+}
+#bg-orb-1 { width: 520px; height: 520px; top: -180px; left: -180px;
+            background: radial-gradient(circle, var(--accent) 0%, transparent 70%); }
+#bg-orb-2 { width: 480px; height: 480px; bottom: -160px; right: -160px;
+            background: radial-gradient(circle, var(--teal) 0%, transparent 70%); opacity: 0.25; }
+
+.hidden { display: none !important; }
+.loading { padding: var(--s-7); color: var(--text-muted); text-align: center; }
